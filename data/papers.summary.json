@@ -1,0 +1,214 @@
+{
+  "raw_hits": 3585,
+  "raw_hits_search": 2203,
+  "raw_hits_citation": 1382,
+  "after_merge": 1725,
+  "candidates": 677,
+  "candidates_found_by_search": 593,
+  "candidates_found_by_citation": 622,
+  "candidates_found_by_both": 538,
+  "with_doi_and_arxiv": 443,
+  "with_arxiv": 510,
+  "screened_out_on_title_alone": 192,
+  "screened_out_on_title_alone_citing_an_anchor": 73,
+  "network_requests": 1,
+  "cache_hits": 50,
+  "queries": [
+    {
+      "service": "crossref",
+      "query": "CsV3Sb5",
+      "total": 100,
+      "fetched": 92,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "CsV 3 Sb 5 kagome single crystal",
+      "total": 1810885,
+      "fetched": 113,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "KV3Sb5",
+      "total": 15,
+      "fetched": 12,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "KV 3 Sb 5 kagome",
+      "total": 79885,
+      "fetched": 77,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "RbV3Sb5",
+      "total": 13,
+      "fetched": 8,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "RbV 3 Sb 5 kagome",
+      "total": 60647,
+      "fetched": 91,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "AV3Sb5 kagome",
+      "total": 4308,
+      "fetched": 38,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "AV 3 Sb 5 kagome",
+      "total": 102046,
+      "fetched": 90,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "CsCr3Sb5",
+      "total": 7,
+      "fetched": 7,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "CsCr 3 Sb 5 kagome",
+      "total": 61565,
+      "fetched": 88,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "CsTi3Bi5",
+      "total": 4,
+      "fetched": 4,
+      "failed": false
+    },
+    {
+      "service": "crossref",
+      "query": "CsTi 3 Bi 5 kagome",
+      "total": 232746,
+      "fetched": 62,
+      "failed": false
+    },
+    {
+      "service": "arxiv",
+      "query": "all:CsV3Sb5 OR all:\"CsV$_3$Sb$_5$\"",
+      "total": 249,
+      "fetched": 249,
+      "failed": false
+    },
+    {
+      "service": "arxiv",
+      "query": "all:KV3Sb5 OR all:\"KV$_3$Sb$_5$\"",
+      "total": 51,
+      "fetched": 51,
+      "failed": false
+    },
+    {
+      "service": "arxiv",
+      "query": "all:RbV3Sb5 OR all:\"RbV$_3$Sb$_5$\"",
+      "total": 46,
+      "fetched": 46,
+      "failed": false
+    },
+    {
+      "service": "arxiv",
+      "query": "all:AV3Sb5 OR all:\"AV$_3$Sb$_5$\"",
+      "total": 184,
+      "fetched": 184,
+      "failed": false
+    },
+    {
+      "service": "arxiv",
+      "query": "all:CsCr3Sb5 OR all:\"CsCr$_3$Sb$_5$\"",
+      "total": 21,
+      "fetched": 21,
+      "failed": false
+    },
+    {
+      "service": "arxiv",
+      "query": "all:CsTi3Bi5 OR all:\"CsTi$_3$Bi$_5$\"",
+      "total": 22,
+      "fetched": 22,
+      "failed": false
+    },
+    {
+      "service": "arxiv",
+      "query": "all:\"kagome superconductor\"",
+      "total": 265,
+      "fetched": 265,
+      "failed": false
+    },
+    {
+      "service": "arxiv",
+      "query": "all:\"kagome metal\"",
+      "total": 569,
+      "fetched": 569,
+      "failed": false
+    },
+    {
+      "service": "semanticscholar",
+      "query": "CsV3Sb5 single crystal",
+      "total": null,
+      "fetched": 0,
+      "failed": true
+    },
+    {
+      "service": "semanticscholar",
+      "query": "CsCr3Sb5",
+      "total": 19,
+      "fetched": 19,
+      "failed": false
+    },
+    {
+      "service": "semanticscholar",
+      "query": "KV3Sb5",
+      "total": 49,
+      "fetched": 49,
+      "failed": false
+    },
+    {
+      "service": "semanticscholar",
+      "query": "RbV3Sb5",
+      "total": 46,
+      "fetched": 46,
+      "failed": false
+    },
+    {
+      "service": "openalex",
+      "query": "anchor 10.1103/physrevmaterials.3.094407",
+      "total": 898,
+      "fetched": 0,
+      "failed": false
+    },
+    {
+      "service": "openalex",
+      "query": "anchor 10.1103/physrevlett.125.247002",
+      "total": 1150,
+      "fetched": 0,
+      "failed": false
+    },
+    {
+      "service": "openalex",
+      "query": "anchor 10.1038/s41586-024-07761-x",
+      "total": 169,
+      "fetched": 0,
+      "failed": false
+    },
+    {
+      "service": "openalex",
+      "query": "cites an anchor paper",
+      "total": 1413,
+      "fetched": 1382,
+      "failed": false
+    }
+  ]
+}

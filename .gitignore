@@ -1,0 +1,19 @@
+# Local cache of downloaded paper text and other working files.
+# Not part of the repository.
+_private/
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Built from the CSV files by python -m kgr.db
+data/*.db
+
+# OCaml build output
+whatif/_build/

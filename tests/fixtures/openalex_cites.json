@@ -1,0 +1,327 @@
+{
+ "meta": {
+  "count": 894,
+  "per_page": 3,
+  "next_cursor": "IlsxMDAuMCwgNzQzLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzMxMzY5NTk4ODMnXSI="
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W3099516921",
+   "doi": "https://doi.org/10.1103/physrevlett.125.247002",
+   "title": "Cs V 3 Sb 5: A Z 2 Topological Kagome Metal with a Superconducting Ground State",
+   "publication_year": 2020,
+   "language": "en",
+   "type": "article",
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Brenden R. Ortiz"
+     }
+    },
+    {
+     "author": {
+      "display_name": "Samuel M. L. Teicher"
+     }
+    },
+    {
+     "author": {
+      "display_name": "Yong Hu"
+     }
+    }
+   ],
+   "primary_location": {
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1103/physrevlett.125.247002",
+    "source": {
+     "display_name": "Physical Review Letters"
+    },
+    "license": null,
+    "version": "publishedVersion"
+   },
+   "locations": [
+    {
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1103/physrevlett.125.247002",
+     "source": {
+      "display_name": "Physical Review Letters"
+     },
+     "license": null,
+     "version": "publishedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/33412053",
+     "source": {
+      "display_name": "PubMed"
+     },
+     "license": null,
+     "version": "publishedVersion"
+    },
+    {
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2011.06745",
+     "source": {
+      "display_name": "arXiv"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://escholarship.org/uc/item/72p508w0",
+     "source": {
+      "display_name": "eScholarship (California Digital Library)"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://www.osti.gov/biblio/1735841",
+     "source": {
+      "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://www.osti.gov/biblio/1762145",
+     "source": {
+      "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    }
+   ],
+   "abstract_inverted_index": {
+    "Placeholder": [
+     0
+    ],
+    "abstract": [
+     1
+    ],
+    "naming": [
+     2
+    ],
+    "CsV3Sb5.": [
+     3
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W3152768594",
+   "doi": "https://doi.org/10.1038/s41563-021-01034-y",
+   "title": "Unconventional chiral charge order in kagome superconductor KV3Sb5",
+   "publication_year": 2021,
+   "language": "en",
+   "type": "article",
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Yu-Xiao Jiang"
+     }
+    },
+    {
+     "author": {
+      "display_name": "Jia-Xin Yin"
+     }
+    },
+    {
+     "author": {
+      "display_name": "Marco Michael Denner"
+     }
+    }
+   ],
+   "primary_location": {
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1038/s41563-021-01034-y",
+    "source": {
+     "display_name": "Nature Materials"
+    },
+    "license": null,
+    "version": "publishedVersion"
+   },
+   "locations": [
+    {
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1038/s41563-021-01034-y",
+     "source": {
+      "display_name": "Nature Materials"
+     },
+     "license": null,
+     "version": "publishedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/34112979",
+     "source": {
+      "display_name": "PubMed"
+     },
+     "license": null,
+     "version": "publishedVersion"
+    },
+    {
+     "is_oa": true,
+     "landing_page_url": "https://www.dora.lib4ri.ch/psi/item/psi:38090",
+     "source": {
+      "display_name": "DORA PSI (Paul Scherrer Institute)"
+     },
+     "license": "other-oa",
+     "version": "acceptedVersion"
+    },
+    {
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2012.15709",
+     "source": {
+      "display_name": "arXiv"
+     },
+     "license": "cc-by",
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://hdl.handle.net/10356/155563",
+     "source": {
+      "display_name": "DR-NTU (Nanyang Technological University)"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": true,
+     "landing_page_url": "https://escholarship.org/uc/item/2dv263mp",
+     "source": {
+      "display_name": "eScholarship (California Digital Library)"
+     },
+     "license": "cc-by-nc",
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": true,
+     "landing_page_url": "https://www.osti.gov/biblio/1902655",
+     "source": {
+      "display_name": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://www.zora.uzh.ch/handle/20.500.14742/189484",
+     "source": {
+      "display_name": "Zurich Open Repository and Archive (University of Zurich)"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.5167/uzh-210939",
+     "source": {
+      "display_name": "Zurich Open Repository and Archive (University of Zurich)"
+     },
+     "license": null,
+     "version": null
+    }
+   ],
+   "abstract_inverted_index": null
+  },
+  {
+   "id": "https://openalex.org/W3136959883",
+   "doi": "https://doi.org/10.1038/s41586-021-03983-5",
+   "title": "Roton pair density wave in a strong-coupling kagome superconductor",
+   "publication_year": 2021,
+   "language": "en",
+   "type": "article",
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Hui Chen"
+     }
+    },
+    {
+     "author": {
+      "display_name": "Haitao Yang"
+     }
+    },
+    {
+     "author": {
+      "display_name": "Bin Hu"
+     }
+    }
+   ],
+   "primary_location": {
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1038/s41586-021-03983-5",
+    "source": {
+     "display_name": "Nature"
+    },
+    "license": null,
+    "version": "publishedVersion"
+   },
+   "locations": [
+    {
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1038/s41586-021-03983-5",
+     "source": {
+      "display_name": "Nature"
+     },
+     "license": null,
+     "version": "publishedVersion"
+    },
+    {
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.21203/rs.3.rs-355323/v1",
+     "source": {
+      "display_name": "Research Square"
+     },
+     "license": "cc-by",
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/34587621",
+     "source": {
+      "display_name": "PubMed"
+     },
+     "license": null,
+     "version": "publishedVersion"
+    },
+    {
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2103.09188",
+     "source": {
+      "display_name": "arXiv"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    },
+    {
+     "is_oa": false,
+     "landing_page_url": "https://www.nature.com/articles/s41586-021-03983-5",
+     "source": {
+      "display_name": "RePEc: Research Papers in Economics"
+     },
+     "license": null,
+     "version": "submittedVersion"
+    }
+   ],
+   "abstract_inverted_index": {
+    "Placeholder": [
+     0
+    ],
+    "abstract": [
+     1
+    ],
+    "naming": [
+     2
+    ],
+    "CsV3Sb5.": [
+     3
+    ]
+   }
+  }
+ ],
+ "group_by": []
+}

@@ -1,0 +1,201 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 3,
+  "items": [
+   {
+    "DOI": "10.1103/physrevlett.125.247002",
+    "title": [
+     "<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:mi>Cs</mml:mi>\n                        <mml:msub>\n                          <mml:mrow>\n                            <mml:mi mathvariant=\"normal\">V</mml:mi>\n                          </mml:mrow>\n                          <mml:mrow>\n                            <mml:mn>3</mml:mn>\n                          </mml:mrow>\n                        </mml:msub>\n                        <mml:mrow>\n                          <mml:msub>\n                            <mml:mrow>\n                              <mml:mi>Sb</mml:mi>\n                            </mml:mrow>\n                            <mml:mrow>\n                              <mml:mn>5</mml:mn>\n                            </mml:mrow>\n                          </mml:msub>\n                        </mml:mrow>\n                      </mml:mrow>\n                    </mml:math>\n                    : A\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:msub>\n                        <mml:mi mathvariant=\"double-struck\">Z</mml:mi>\n                        <mml:mn>2</mml:mn>\n                      </mml:msub>\n                    </mml:math>\n                    Topological Kagome Metal with a Superconducting Ground State"
+    ],
+    "author": [
+     {
+      "family": "Ortiz",
+      "given": "Brenden R."
+     },
+     {
+      "family": "Teicher",
+      "given": "Samuel M. L."
+     },
+     {
+      "family": "Hu",
+      "given": "Yong"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       12,
+       10
+      ]
+     ]
+    },
+    "type": "journal-article",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         12,
+         10
+        ]
+       ],
+       "date-time": "2020-12-10T00:00:00Z",
+       "timestamp": 1607558400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://link.aps.org/licenses/aps-default-license"
+     }
+    ],
+    "container-title": [
+     "Physical Review Letters"
+    ]
+   },
+   {
+    "DOI": "10.1038/s41586-024-07761-x",
+    "title": [
+     "Superconductivity under pressure in a chromium-based kagome metal"
+    ],
+    "author": [
+     {
+      "family": "Liu",
+      "given": "Yi"
+     },
+     {
+      "family": "Liu",
+      "given": "Zi-Yi"
+     },
+     {
+      "family": "Bao",
+      "given": "Jin-Ke"
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2024,
+       8,
+       28
+      ]
+     ]
+    },
+    "type": "journal-article",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         8,
+         28
+        ]
+       ],
+       "date-time": "2024-08-28T00:00:00Z",
+       "timestamp": 1724803200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2024,
+         8,
+         28
+        ]
+       ],
+       "date-time": "2024-08-28T00:00:00Z",
+       "timestamp": 1724803200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+     }
+    ],
+    "container-title": [
+     "Nature"
+    ]
+   },
+   {
+    "DOI": "10.1103/physrevmaterials.3.094407",
+    "title": [
+     "New kagome prototype materials: discovery of\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi>KV</mml:mi>\n                          <mml:mn>3</mml:mn>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>Sb</mml:mi>\n                          <mml:mn>5</mml:mn>\n                        </mml:msub>\n                        <mml:mo>,</mml:mo>\n                        <mml:msub>\n                          <mml:mi>RbV</mml:mi>\n                          <mml:mn>3</mml:mn>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>Sb</mml:mi>\n                          <mml:mn>5</mml:mn>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>\n                    , and\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi>CsV</mml:mi>\n                          <mml:mn>3</mml:mn>\n                        </mml:msub>\n                        <mml:msub>\n                          <mml:mi>Sb</mml:mi>\n                          <mml:mn>5</mml:mn>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>"
+    ],
+    "author": [
+     {
+      "family": "Ortiz",
+      "given": "Brenden R."
+     },
+     {
+      "family": "Gomes",
+      "given": "Lídia C."
+     },
+     {
+      "family": "Morey",
+      "given": "Jennifer R."
+     }
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2019,
+       9,
+       16
+      ]
+     ]
+    },
+    "type": "journal-article",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2019,
+         9,
+         16
+        ]
+       ],
+       "date-time": "2019-09-16T00:00:00Z",
+       "timestamp": 1568592000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://link.aps.org/licenses/aps-default-license"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2020,
+         9,
+         15
+        ]
+       ],
+       "date-time": "2020-09-15T00:00:00Z",
+       "timestamp": 1600128000000
+      },
+      "content-version": "am",
+      "delay-in-days": 365,
+      "URL": "https://link.aps.org/licenses/aps-default-accepted-manuscript-license"
+     }
+    ],
+    "container-title": [
+     "Physical Review Materials"
+    ]
+   }
+  ],
+  "items-per-page": 20,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

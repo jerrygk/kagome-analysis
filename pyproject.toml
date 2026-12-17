@@ -1,0 +1,24 @@
+[project]
+name = "kagome-growth-records"
+version = "0.1.0"
+description = "An open record of published flux-growth recipes for kagome metals, in a format that can also record failed growths"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "numpy>=1.26", "jsonschema>=4"]
+notebooks = ["pandas>=2", "matplotlib>=3.8", "jupyter"]
+ml = ["torch>=2.2"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["live: talks to the real search services (run with KGR_LIVE=1)"]

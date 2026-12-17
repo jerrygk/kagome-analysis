@@ -1,0 +1,50 @@
+{
+  "record_id": "arxiv-2309.13514-r1",
+  "schema_version": "0.1",
+  "source": {
+    "kind": "preprint",
+    "doi": "10.1038/s41586-024-07761-x",
+    "arxiv_id": "2309.13514",
+    "version_read": "arXiv",
+    "language": "en",
+    "licence": "http://creativecommons.org/licenses/by/4.0/",
+    "locator": "Methods, first paragraph",
+    "lab_id": null
+  },
+  "recipe_origin": {"kind": "original", "cites": []},
+  "target_compound": "CsCr3Sb5",
+  "family": "CsCr3Sb5",
+  "method": "self_flux",
+  "loading": {
+    "components": [],
+    "flux_description": "CsSb-CsSb2 eutectic",
+    "total_mass_g": null
+  },
+  "container": {
+    "crucible": "alumina",
+    "outer": "welded Ta tube inside an evacuated silica ampoule",
+    "atmosphere": "argon"
+  },
+  "programme": {
+    "max_temperature_c": 900,
+    "hold_time_h": 18,
+    "cooling_steps": [
+      {"from_c": 900, "to_c": 600, "rate_c_per_h": null, "rate_is_derived": false, "rate_stated_as": "2-4"}
+    ],
+    "flux_removal": null
+  },
+  "outcome": {
+    "status": "success",
+    "failure_mode": null,
+    "phases_found": ["CsCr3Sb5"],
+    "largest_dimension_mm": 0.5,
+    "dimensions_mm": [0.5, 0.5, 0.02],
+    "size_basis": "stated_maximum",
+    "size_refers_to": "as_grown_crystal",
+    "composition_at_percent": null,
+    "composition_method": "EDS",
+    "notes": "Read from the arXiv version, which gives ranges (850-900 C, 2-4 C/h, to 500-600 C); the upper temperatures are entered. The journal version gives single values (900 C, 2 C/h, to 600 C) and a loading ratio, and would be a separate reading."
+  },
+  "extraction": {"by": "hand", "checks_failed": []},
+  "visibility": "public"
+}

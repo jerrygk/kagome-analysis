@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+    <responseDate>2026-12-10T17:47:05Z</responseDate>
+                <request verb="GetRecord" identifier="oai:arXiv.org:2011.06745" metadataPrefix="arXiv">http://oaipmh.arxiv.org/oai</request>
+
+
+    <GetRecord>
+                <record>
+                <header>
+        <identifier>oai:arXiv.org:2011.06745</identifier>
+        <datestamp>2021-03-04</datestamp>
+            <setSpec>physics:cond-mat:mtrl-sci</setSpec>
+            <setSpec>physics:cond-mat:str-el</setSpec>
+            <setSpec>physics:cond-mat:supr-con</setSpec>
+            <setSpec>physics:physics:app-ph</setSpec>
+    </header>
+
+            <metadata>
+                        <arXiv xmlns="http://arxiv.org/OAI/arXiv/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://arxiv.org/OAI/arXiv/ https://oaipmh.arxiv.org/OAI/arXiv.xsd">
+        <id>2011.06745</id>
+        <created>2020-11-13</created>
+            <updated>2021-03-04</updated>
+        <authors>
+                <author>
+                    <keyname>Ortiz</keyname>
+                        <forenames>Brenden R.</forenames>
+                </author>
+                <author>
+                    <keyname>Teicher</keyname>
+                        <forenames>Samuel M. L.</forenames>
+                </author>
+                <author>
+                    <keyname>Hu</keyname>
+                        <forenames>Yong</forenames>
+                </author>
+                <author>
+                    <keyname>Zuo</keyname>
+                        <forenames>Julia L.</forenames>
+                </author>
+                <author>
+                    <keyname>Sarte</keyname>
+                        <forenames>Paul M.</forenames>
+                </author>
+                <author>
+                    <keyname>Schueller</keyname>
+                        <forenames>Emily C.</forenames>
+                </author>
+                <author>
+                    <keyname>Abeykoon</keyname>
+                        <forenames>A. M. Milinda</forenames>
+                </author>
+                <author>
+                    <keyname>Krogstad</keyname>
+                        <forenames>Matthew J.</forenames>
+                </author>
+                <author>
+                    <keyname>Rosenkranz</keyname>
+                        <forenames>Stefan</forenames>
+                </author>
+                <author>
+                    <keyname>Osborn</keyname>
+                        <forenames>Raymond</forenames>
+                </author>
+                <author>
+                    <keyname>Seshadri</keyname>
+                        <forenames>Ram</forenames>
+                </author>
+                <author>
+                    <keyname>Balents</keyname>
+                        <forenames>Leon</forenames>
+                </author>
+                <author>
+                    <keyname>He</keyname>
+                        <forenames>Junfeng</forenames>
+                </author>
+                <author>
+                    <keyname>Wilson</keyname>
+                        <forenames>Stephen D.</forenames>
+                </author>
+        </authors>
+        <title>CsV$_3$Sb$_5$: a $\mathbb{Z}_2$ topological kagome metal with a superconducting ground state</title>
+            <categories>cond-mat.mtrl-sci cond-mat.str-el cond-mat.supr-con physics.app-ph</categories>
+            <comments>6 pages, 4 figures</comments>
+            <doi>10.1103/PhysRevLett.125.247002</doi>
+            <license>http://arxiv.org/licenses/nonexclusive-distrib/1.0/</license>
+            <abstract>Placeholder written for the tests in place of the abstract: a paper on the kagome metal CsV3Sb5.</abstract>
+    </arXiv>
+
+            </metadata>
+        </record>
+
+    </GetRecord>
+</OAI-PMH>

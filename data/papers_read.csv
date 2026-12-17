@@ -1,0 +1,481 @@
+arxiv_id,has_growth_paragraph,recipe_origins,n_recipes,read_from
+2011.06745,yes,cited,1,passage
+2102.09328,yes,original,1,passage
+2104.01125,yes,cited,1,passage
+2104.14022,yes,cited,1,passage
+2106.06497,yes,cited,1,passage
+2109.06809,yes,cited,1,passage
+2112.06565,yes,original,1,passage
+2209.03840,yes,original,1,passage
+2305.02393,yes,original,2,passage
+2309.13514,yes,original,1,passage
+2402.14534,yes,cited,2,passage
+2410.22929,yes,original,1,passage
+2506.16165,yes,cited,1,passage
+2603.18672,yes,cited,1,passage
+1912.12288,yes,original,1,passage
+2011.01085,no,none,0,passage
+2012.04737,yes,original,1,passage
+2012.05898,yes,cited,1,passage
+2012.09097,yes,original,1,passage
+2012.15709,yes,original,1,passage
+2101.10193,yes,original,1,passage
+2102.08356,yes,original,1,passage
+2102.10959,yes,cited,1,passage
+2102.10987,yes,cited,1,passage
+2103.03118,yes,cited,1,passage
+2103.04760,yes,cited,1,passage
+2103.06325,no,none,0,passage
+2103.07912,yes,cited,1,passage
+2103.09188,yes,original,1,passage
+2103.09769,yes,original,2,passage
+2103.11796,yes,cited,2,passage
+2103.12507,yes,original,1,passage
+2103.15078,no,none,0,passage
+2104.00374,yes,cited,1,passage
+2104.01015,yes,cited,1,passage
+2104.02725,no,none,0,passage
+2104.05556,yes,cited,1,passage
+2104.06698,yes,cited,1,passage
+2104.06909,yes,cited,1,passage
+2104.08042,yes,cited,1,passage
+2104.08193,yes,cited,1,passage
+2104.08209,yes,cited,1,passage
+2104.08810,yes,cited,1,passage
+2104.09173,no,none,0,passage
+2104.14487,yes,original,2,passage
+2105.01689,yes,cited,1,passage
+2105.04542,yes,original,1,passage
+2105.05117,yes,original,1,passage
+2105.07732,yes,cited,1,passage
+2105.09248,yes,cited,1,passage
+2105.11393,yes,cited,1,passage
+2106.01248,yes,cited,1,passage
+2106.05922,no,none,0,passage
+2106.07896,yes,cited,1,passage
+2106.13443,yes,original,1,passage
+2106.13622,yes,cited,2,passage
+2107.00269,yes,cited,1,passage
+2107.02688,yes,original,1,passage
+2107.04545,yes,original,1,passage
+2107.04546,no,none,0,passage
+2107.10714,yes,cited,1,passage
+2107.11326,yes,cited,1,passage
+2108.01574,yes,original,1,passage
+2108.09434,yes,cited,1,passage
+2108.10263,yes,cited,1,passage
+2109.01921,no,none,0,passage
+2109.03418,yes,original,1,passage
+2109.10809,no,none,0,passage
+2109.11286,yes,cited,1,passage
+2109.12778,yes,original,2,passage
+2110.00289,yes,cited,1,passage
+2110.07538,yes,original,1,passage
+2110.09056,yes,cited,2,passage
+2110.09782,yes,original,2,passage
+2110.09816,no,none,0,passage
+2110.10553,yes,cited,1,passage
+2110.10912,yes,cited,1,passage
+2110.11228,yes,original,1,passage
+2110.11306,yes,cited,1,passage
+2110.11311,yes,original,2,passage
+2110.11452,yes,original,2,passage
+2110.12651,yes,original,1,passage
+2110.13085,yes,cited,1,passage
+2111.00654,no,none,0,passage
+2111.00727,yes,cited,1,passage
+2111.07314,no,none,0,passage
+2112.02559,yes,original,1,passage
+2112.07501,yes,cited,1,passage
+2112.15288,yes,cited,1,passage
+2201.05188,yes,cited,3,passage
+2201.05211,yes,cited,1,passage
+2201.05330,yes,cited,1,passage
+2201.06477,no,none,0,passage
+2201.07780,no,none,0,passage
+2201.10352,yes,original,1,passage
+2202.01902,yes,cited,1,passage
+2202.05588,no,none,0,passage
+2202.05645,no,none,0,passage
+2202.07713,no,none,0,passage
+2202.08570,yes,original,1,passage
+2202.11521,no,none,0,passage
+2203.03524,no,none,0,passage
+2203.05055,yes,cited,1,passage
+2203.05770,yes,original,1,passage
+2203.09386,yes,cited,1,passage
+2203.09593,yes,cited,1,passage
+2203.11467,yes,original,1,passage
+2203.12317,yes,cited,1,passage
+2203.15057,yes,cited,3,passage
+2204.09637,yes,original,1,passage
+2204.10116,yes,original,3,passage
+2205.04582,yes,original,1,passage
+2205.04902,yes,cited,1,passage
+2205.06317,yes,cited,2,passage
+2206.02315,yes,cited,1,passage
+2206.02580,yes,original,1,passage
+2207.02407,yes,cited;original,2,passage
+2207.10608,yes,original,2,passage
+2208.05523,yes,original,1,passage
+2208.08036,yes,cited,1,passage
+2209.01089,yes,cited,3,passage
+2209.07340,yes,cited,1,passage
+2209.10570,no,none,0,passage
+2209.11656,yes,original,4,passage
+2209.13342,yes,cited,2,passage
+2209.14556,yes,cited,1,passage
+2210.06523,no,none,0,passage
+2210.07585,no,none,0,passage
+2210.10437,yes,original,1,passage
+2210.12934,yes,original,1,passage
+2210.13250,yes,original,1,passage
+2210.13896,yes,cited,1,passage
+2210.16890,yes,cited,1,passage
+2211.04216,yes,cited,3,passage
+2211.04570,yes,original,2,passage
+2211.12264,yes,original,1,passage
+2211.15102,yes,cited,1,passage
+2211.16477,yes,cited,1,passage
+2212.02899,yes,original,1,passage
+2212.04447,yes,cited,1,passage
+2212.04460,yes,original,1,passage
+2301.01633,yes,original,2,passage
+2301.07374,yes,original,1,passage
+2301.08853,yes,cited,1,passage
+2301.12034,yes,cited,3,passage
+2302.05115,yes,cited,1,passage
+2302.10699,yes,original,1,passage
+2302.12227,yes,original,1,passage
+2303.00875,yes,original,2,passage
+2303.01225,yes,cited,1,passage
+2303.03874,yes,cited,2,passage
+2303.06915,yes,cited,2,passage
+2303.07254,yes,cited,2,passage
+2303.08598,no,none,0,passage
+2303.10265,yes,cited,1,passage
+2303.11072,yes,original,1,passage
+2303.13704,yes,original,1,passage
+2304.00972,yes,cited,1,passage
+2304.01084,yes,original,1,passage
+2304.01122,no,none,0,passage
+2304.01740,yes,cited,3,passage
+2304.06436,yes,original,1,passage
+2304.11820,yes,original,2,passage
+2304.14728,yes,original,2,passage
+2305.01086,yes,original,3,passage
+2305.02751,yes,cited,1,passage
+2306.00593,yes,cited;original,2,passage
+2306.07868,yes,original,2,passage
+2306.10230,yes,original,1,passage
+2306.13297,yes,cited,1,passage
+2307.01042,yes,cited,1,passage
+2308.01229,yes,original,1,passage
+2308.04128,yes,original,1,passage
+2308.07482,yes,original,1,passage
+2309.00264,yes,original,1,passage
+2309.14574,yes,cited,1,passage
+2309.16985,yes,cited;original,2,passage
+2310.04339,no,none,0,passage
+2310.06102,yes,original,1,passage
+2310.12890,yes,cited,1,passage
+2311.05156,yes,cited,1,passage
+2312.06407,yes,cited,2,passage
+2312.16640,yes,cited,1,passage
+2401.13628,yes,cited,2,passage
+2401.15918,yes,cited,2,passage
+2402.03765,yes,original,2,passage
+2402.06248,yes,cited,1,passage
+2402.11130,no,none,0,passage
+2402.11519,yes,cited,2,passage
+2403.02577,yes,original,1,passage
+2403.04391,yes,cited,1,passage
+2403.06085,yes,cited,4,passage
+2403.07504,no,none,0,passage
+2403.09395,yes,cited;original,2,passage
+2403.09950,yes,cited,1,passage
+2403.11416,yes,cited,1,passage
+2404.11115,yes,cited,2,passage
+2404.11131,yes,original,2,passage
+2404.14790,yes,cited,1,passage
+2404.18472,yes,original,1,passage
+2405.04059,no,none,0,passage
+2405.10583,yes,original,1,passage
+2405.12592,no,none,0,passage
+2406.03740,yes,cited,1,passage
+2406.06913,yes,original,1,passage
+2406.11212,yes,original,1,passage
+2406.13164,yes,original,1,passage
+2406.17769,yes,original,1,passage
+2407.03147,yes,cited,1,passage
+2407.03189,yes,cited,1,passage
+2407.14391,yes,cited,1,passage
+2407.17015,yes,cited,1,passage
+2408.03750,yes,original,1,passage
+2408.08117,yes,cited,1,passage
+2408.08842,yes,cited,1,passage
+2408.10402,no,none,0,passage
+2408.10526,no,none,0,passage
+2409.03688,yes,original,1,passage
+2409.04211,no,none,0,passage
+2409.15738,yes,cited,2,passage
+2409.19921,no,none,0,passage
+2410.12587,yes,original,1,passage
+2410.13162,no,none,0,passage
+2410.16465,yes,cited,1,passage
+2411.04848,yes,cited,1,passage
+2411.05611,yes,original,1,passage
+2411.06778,yes,cited,1,passage
+2411.10447,no,none,0,passage
+2411.15333,yes,original,1,passage
+2411.16625,yes,cited,1,passage
+2411.18744,no,none,0,passage
+2412.02469,no,none,0,passage
+2412.07190,no,none,0,passage
+2412.18446,yes,cited,2,passage
+2412.19919,yes,original,1,passage
+2501.18389,yes,cited,1,passage
+2502.08537,yes,original,1,passage
+2502.14347,yes,cited,1,passage
+2502.14568,yes,original,1,passage
+2502.19589,yes,original,1,passage
+2502.20733,yes,original,1,passage
+2502.20735,yes,cited,1,passage
+2503.07442,yes,cited,1,passage
+2503.07474,yes,cited,2,passage
+2503.13351,yes,original,1,passage
+2503.15849,yes,cited,1,passage
+2503.17124,no,none,0,passage
+2503.19032,yes,original,2,passage
+2504.01763,yes,cited,1,passage
+2504.04019,yes,cited;original,2,passage
+2504.13564,yes,cited,1,passage
+2504.16620,yes,cited,1,passage
+2505.05150,yes,original,1,passage
+2505.19686,no,none,0,passage
+2506.04601,yes,original,1,passage
+2507.03266,yes,original,2,passage
+2508.13290,yes,cited,3,passage
+2508.15266,no,none,0,passage
+2508.16099,yes,cited,1,passage
+2509.06066,yes,original,1,passage
+2509.10630,yes,cited,1,passage
+2509.17467,yes,original,1,passage
+2509.26596,no,none,0,passage
+2510.05018,yes,original,1,passage
+2510.05234,no,none,0,passage
+2510.10543,no,none,0,passage
+2510.19790,yes,original,1,passage
+2510.26010,yes,original,2,passage
+2511.01238,yes,original,1,passage
+2511.09402,yes,cited,2,passage
+2511.18059,yes,cited;original,2,passage
+2511.21195,yes,cited,1,passage
+2511.22002,yes,original,3,passage
+2512.09256,yes,cited,1,passage
+2512.10010,yes,original,1,passage
+2512.11341,yes,cited,1,passage
+2512.24229,yes,original,1,passage
+2601.01428,yes,cited,1,passage
+2601.09257,yes,original,1,passage
+2601.14439,no,none,0,passage
+2602.17915,yes,original,1,passage
+2603.27409,yes,original,1,passage
+2604.13553,yes,original,1,passage
+2604.15935,yes,original,1,passage
+2605.05101,yes,original,1,passage
+2605.13226,no,none,0,passage
+2605.29665,yes,original,1,passage
+2606.25251,yes,original,1,passage
+2606.29749,yes,cited,1,passage
+2607.10668,no,none,0,passage
+2607.11115,yes,original,1,passage
+2607.14803,yes,original,1,passage
+2607.27148,yes,original,1,passage
+2608.13579,no,none,0,passage
+2608.28848,no,none,0,passage
+2608.29142,no,none,0,passage
+2609.11686,yes,original,2,passage
+2609.11927,yes,cited,1,passage
+2609.13656,no,none,0,passage
+2609.15196,yes,cited,1,passage
+2609.22794,yes,cited,3,passage
+2609.36353,yes,original,1,passage
+2610.12257,yes,original,1,passage
+2610.32097,yes,original,1,passage
+2611.31362,yes,cited,2,passage
+2103.07097,no,none,0,no passage (rule)
+2103.14045,no,none,0,no passage (rule)
+2104.05671,no,none,0,no passage (rule)
+2104.08425,no,none,0,no passage (rule)
+2104.10138,no,none,0,no passage (rule)
+2104.12725,no,none,0,no passage (rule)
+2105.00450,no,none,0,no passage (rule)
+2105.00550,no,none,0,no passage (rule)
+2105.01397,no,none,0,no passage (rule)
+2105.09898,no,none,0,no passage (rule)
+2105.15204,no,none,0,no passage (rule)
+2106.04395,no,none,0,no passage (rule)
+2106.09717,no,none,0,no passage (rule)
+2106.11477,no,none,0,no passage (rule)
+2107.05372,no,none,0,no passage (rule)
+2107.09050,no,none,0,no passage (rule)
+2108.04703,no,none,0,no passage (rule)
+2108.04876,no,none,0,no passage (rule)
+2108.07784,no,none,0,no passage (rule)
+2108.10897,no,none,0,no passage (rule)
+2109.12582,no,none,0,no passage (rule)
+2109.12588,no,none,0,no passage (rule)
+2110.06266,no,none,0,no passage (rule)
+2110.10171,no,none,0,no passage (rule)
+2110.10359,no,none,0,no passage (rule)
+2111.09342,no,none,0,no passage (rule)
+2112.02808,no,none,0,no passage (rule)
+2112.08559,no,none,0,no passage (rule)
+2201.02643,no,none,0,no passage (rule)
+2201.10088,no,none,0,no passage (rule)
+2202.00906,no,none,0,no passage (rule)
+2203.01558,no,none,0,no passage (rule)
+2203.01930,no,none,0,no passage (rule)
+2203.09329,no,none,0,no passage (rule)
+2204.05029,no,none,0,no passage (rule)
+2204.05216,no,none,0,no passage (rule)
+2204.10328,no,none,0,no passage (rule)
+2205.04907,no,none,0,no passage (rule)
+2205.12657,no,none,0,no passage (rule)
+2207.07877,no,none,0,no passage (rule)
+2207.08068,no,none,0,no passage (rule)
+2207.12820,no,none,0,no passage (rule)
+2208.03709,no,none,0,no passage (rule)
+2208.13521,no,none,0,no passage (rule)
+2209.01294,no,none,0,no passage (rule)
+2209.02351,no,none,0,no passage (rule)
+2209.02794,no,none,0,no passage (rule)
+2209.10768,no,none,0,no passage (rule)
+2209.13745,no,none,0,no passage (rule)
+2210.00023,no,none,0,no passage (rule)
+2211.11372,no,none,0,no passage (rule)
+2212.02399,no,none,0,no passage (rule)
+2212.07958,no,none,0,no passage (rule)
+2212.13319,no,none,0,no passage (rule)
+2301.06278,no,none,0,no passage (rule)
+2301.10299,no,none,0,no passage (rule)
+2302.01615,no,none,0,no passage (rule)
+2302.02906,no,none,0,no passage (rule)
+2302.03622,no,none,0,no passage (rule)
+2302.06211,no,none,0,no passage (rule)
+2302.10178,no,none,0,no passage (rule)
+2303.04924,no,none,0,no passage (rule)
+2303.16007,no,none,0,no passage (rule)
+2304.07669,no,none,0,no passage (rule)
+2304.14822,no,none,0,no passage (rule)
+2305.18087,no,none,0,no passage (rule)
+2305.18093,no,none,0,no passage (rule)
+2306.05034,no,none,0,no passage (rule)
+2306.06242,no,none,0,no passage (rule)
+2306.16343,no,none,0,no passage (rule)
+2306.17616,no,none,0,no passage (rule)
+2307.04750,no,none,0,no passage (rule)
+2307.06230,no,none,0,no passage (rule)
+2307.12861,no,none,0,no passage (rule)
+2308.11930,no,none,0,no passage (rule)
+2308.13796,no,none,0,no passage (rule)
+2309.03288,no,none,0,no passage (rule)
+2309.14812,no,none,0,no passage (rule)
+2310.06024,no,none,0,no passage (rule)
+2311.02289,no,none,0,no passage (rule)
+2311.04094,no,none,0,no passage (rule)
+2311.04099,no,none,0,no passage (rule)
+2311.05946,no,none,0,no passage (rule)
+2311.09290,no,none,0,no passage (rule)
+2311.14112,no,none,0,no passage (rule)
+2401.00410,no,none,0,no passage (rule)
+2401.16770,no,none,0,no passage (rule)
+2402.10455,no,none,0,no passage (rule)
+2402.10458,no,none,0,no passage (rule)
+2403.03911,no,none,0,no passage (rule)
+2403.16119,no,none,0,no passage (rule)
+2404.00963,no,none,0,no passage (rule)
+2404.04701,no,none,0,no passage (rule)
+2404.10835,no,none,0,no passage (rule)
+2404.18366,no,none,0,no passage (rule)
+2405.03137,no,none,0,no passage (rule)
+2405.09451,no,none,0,no passage (rule)
+2405.12141,no,none,0,no passage (rule)
+2406.09910,no,none,0,no passage (rule)
+2406.11447,no,none,0,no passage (rule)
+2406.15273,no,none,0,no passage (rule)
+2406.16398,no,none,0,no passage (rule)
+2408.03352,no,none,0,no passage (rule)
+2408.04233,no,none,0,no passage (rule)
+2408.06174,no,none,0,no passage (rule)
+2408.06178,no,none,0,no passage (rule)
+2408.06953,no,none,0,no passage (rule)
+2408.11337,no,none,0,no passage (rule)
+2409.08139,no,none,0,no passage (rule)
+2410.10992,no,none,0,no passage (rule)
+2410.12276,no,none,0,no passage (rule)
+2410.20944,no,none,0,no passage (rule)
+2410.21678,no,none,0,no passage (rule)
+2411.03664,no,none,0,no passage (rule)
+2411.07427,no,none,0,no passage (rule)
+2411.09337,no,none,0,no passage (rule)
+2412.12908,no,none,0,no passage (rule)
+2501.00251,no,none,0,no passage (rule)
+2501.10998,no,none,0,no passage (rule)
+2501.12646,no,none,0,no passage (rule)
+2501.13260,no,none,0,no passage (rule)
+2502.02923,no,none,0,no passage (rule)
+2502.13608,no,none,0,no passage (rule)
+2502.17005,no,none,0,no passage (rule)
+2502.17590,no,none,0,no passage (rule)
+2503.02929,no,none,0,no passage (rule)
+2503.07015,no,none,0,no passage (rule)
+2503.09821,no,none,0,no passage (rule)
+2503.11754,no,none,0,no passage (rule)
+2503.17121,no,none,0,no passage (rule)
+2504.02751,no,none,0,no passage (rule)
+2504.07883,no,none,0,no passage (rule)
+2504.14166,no,none,0,no passage (rule)
+2504.17995,no,none,0,no passage (rule)
+2506.09864,no,none,0,no passage (rule)
+2507.15527,no,none,0,no passage (rule)
+2507.23329,no,none,0,no passage (rule)
+2508.04433,no,none,0,no passage (rule)
+2508.17327,no,none,0,no passage (rule)
+2508.17454,no,none,0,no passage (rule)
+2509.04571,no,none,0,no passage (rule)
+2509.04724,no,none,0,no passage (rule)
+2509.22634,no,none,0,no passage (rule)
+2510.00134,no,none,0,no passage (rule)
+2510.01305,no,none,0,no passage (rule)
+2510.09777,no,none,0,no passage (rule)
+2510.12730,no,none,0,no passage (rule)
+2511.06389,no,none,0,no passage (rule)
+2511.06995,no,none,0,no passage (rule)
+2512.11177,no,none,0,no passage (rule)
+2512.16131,no,none,0,no passage (rule)
+2512.24831,no,none,0,no passage (rule)
+2602.19499,no,none,0,no passage (rule)
+2603.09665,no,none,0,no passage (rule)
+2603.15123,no,none,0,no passage (rule)
+2603.20849,no,none,0,no passage (rule)
+2603.27826,no,none,0,no passage (rule)
+2604.03531,no,none,0,no passage (rule)
+2604.05506,no,none,0,no passage (rule)
+2604.19328,no,none,0,no passage (rule)
+2604.20546,no,none,0,no passage (rule)
+2605.06150,no,none,0,no passage (rule)
+2605.20573,no,none,0,no passage (rule)
+2606.19740,no,none,0,no passage (rule)
+2607.27769,no,none,0,no passage (rule)
+2608.06775,no,none,0,no passage (rule)
+2608.26022,no,none,0,no passage (rule)
+2608.26751,no,none,0,no passage (rule)
+2608.29156,no,none,0,no passage (rule)
+2609.03513,no,none,0,no passage (rule)
+2609.33806,no,none,0,no passage (rule)
+2609.38071,no,none,0,no passage (rule)
+2610.16253,no,none,0,no passage (rule)
+2610.32359,no,none,0,no passage (rule)
+2611.39928,no,none,0,no passage (rule)

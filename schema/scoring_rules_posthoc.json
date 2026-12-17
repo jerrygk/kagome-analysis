@@ -1,0 +1,28 @@
+{
+  "version": "1 + post hoc 2026-12-13",
+  "fixed_on": "2026-12-10 (tolerances); post hoc rule added 2026-12-13",
+  "note": "The frozen rules of version 1 with one rule added after the results were seen. Results under this file are reported beside those under scoring_rules.json, never in their place.",
+  "tolerances": {
+    "temperature_c_abs": 5.0,
+    "duration_rel": 0.05,
+    "rate_rel": 0.05,
+    "size_rel": 0.1,
+    "ratio_fraction_abs": 0.01
+  },
+  "empty_cell": "An empty cell means the paper does not state the value. Empty in both is agreement and counts in neither precision nor recall.",
+  "unreadable_cell": "A filled cell that the unit rules cannot read is set aside for a person to decide. It is counted as 'adjudicate', never as wrong.",
+  "ranges": "A range matches a range when both ends agree within the tolerance. A single value does not match a range.",
+  "not_scored_automatically": [
+    "flux_as_written",
+    "outer_container",
+    "recipe_cited_from",
+    "where_in_paper",
+    "minutes_spent",
+    "notes"
+  ],
+  "report": "Precision and recall are reported per field, for the random half and the enriched half of the gold sample separately, each with a 95 % Wilson interval.",
+  "post_hoc": {
+    "formula_series": true,
+    "why": "Six of the compound disagreements in the first scoring were differences of writing, not of compound."
+  }
+}

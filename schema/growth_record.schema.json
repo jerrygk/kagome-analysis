@@ -1,0 +1,404 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "growth_record.schema.json",
+  "title": "Flux-growth record",
+  "description": "One growth attempt, or one recipe as a paper reports it. Draft 0.2.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "schema_version",
+    "source",
+    "target_compound",
+    "method",
+    "outcome"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "schema_version": {
+      "enum": [
+        "0.1",
+        "0.2"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "paper",
+            "preprint",
+            "thesis",
+            "lab_record"
+          ]
+        },
+        "doi": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "arxiv_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "version_read": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Which text the facts were read from, e.g. 'arXiv v2' or 'journal'."
+        },
+        "language": {
+          "enum": [
+            "en",
+            "zh",
+            "ja",
+            null
+          ]
+        },
+        "licence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Where in the source the recipe is (section, page), never quoted text."
+        },
+        "lab_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "A label for the growing group, used to model lab-to-lab differences."
+        }
+      }
+    },
+    "recipe_origin": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "original",
+            "cited",
+            "modified_from_cited",
+            "unknown"
+          ]
+        },
+        "cites": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "The references the recipe is taken from: DOIs or arXiv numbers when known, otherwise the paper's own reference entry shortened to first author, journal, volume, page and year."
+        }
+      }
+    },
+    "target_compound": {
+      "type": "string"
+    },
+    "family": {
+      "enum": [
+        "AV3Sb5",
+        "AV3Sb5-doped",
+        "CsCr3Sb5",
+        "ATi3Bi5",
+        "other"
+      ]
+    },
+    "method": {
+      "enum": [
+        "self_flux",
+        "foreign_flux",
+        "other",
+        null
+      ],
+      "description": "null when the paper does not say how the crystals were grown, for example when it only cites a recipe."
+    },
+    "loading": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "species",
+              "molar_parts"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "species": {
+                "type": "string"
+              },
+              "molar_parts": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "mass_g": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            }
+          }
+        },
+        "flux_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "total_mass_g": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "container": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "crucible": {
+          "enum": [
+            "alumina",
+            "tantalum",
+            "quartz",
+            "graphite",
+            "other",
+            null
+          ]
+        },
+        "outer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "e.g. evacuated quartz ampoule, welded Ta tube, steel jacket."
+        },
+        "atmosphere": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "programme": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "max_temperature_c": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 300,
+          "maximum": 1400
+        },
+        "hold_time_h": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 2000
+        },
+        "cooling_steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "from_c": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "to_c": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "rate_c_per_h": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "exclusiveMinimum": 0,
+                "maximum": 400
+              },
+              "rate_is_derived": {
+                "type": "boolean",
+                "description": "True when the rate was computed from a temperature span and a duration."
+              },
+              "rate_stated_as": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "e.g. '2-4' for a range, 'slowly' when no number is given."
+              }
+            }
+          }
+        },
+        "flux_removal": {
+          "enum": [
+            "centrifuge",
+            "water",
+            "ethanol",
+            "mechanical",
+            "none",
+            "other",
+            null
+          ]
+        }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "success",
+            "partial",
+            "failed",
+            "not_reported"
+          ]
+        },
+        "failure_mode": {
+          "enum": [
+            "no_crystals",
+            "wrong_phase",
+            "flux_only",
+            "overflow_or_leak",
+            "ampoule_failure",
+            "too_small_to_use",
+            "other",
+            null
+          ]
+        },
+        "phases_found": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "largest_dimension_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "maximum": 50
+        },
+        "dimensions_mm": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "maxItems": 3
+        },
+        "size_basis": {
+          "enum": [
+            "measured",
+            "by_eye",
+            "from_photo_scale",
+            "stated_typical",
+            "stated_maximum",
+            null
+          ]
+        },
+        "size_refers_to": {
+          "enum": [
+            "as_grown_crystal",
+            "measured_sample",
+            null
+          ]
+        },
+        "composition_at_percent": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        "composition_method": {
+          "enum": [
+            "EDS",
+            "ICP",
+            "XRD_refinement",
+            "other",
+            null
+          ]
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "extraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "by": {
+          "enum": [
+            "hand",
+            "model",
+            "model_then_hand_checked"
+          ]
+        },
+        "checks_failed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "private_until_permission"
+      ]
+    }
+  }
+}

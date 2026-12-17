@@ -1,0 +1,152 @@
+record_id,arxiv_id,compound,recipe_origin,cited_first_author,cited_entry
+arxiv-2011.06745-r1,2011.06745,CsV3Sb5,cited,,See Supplemental material (no paper cited)
+arxiv-2102.09328-r1,2102.09328,CsV3Sb5,original,Yin,"Yin, Superconductivity ... (entry truncated, no journal)"
+arxiv-2104.01125-r1,2104.01125,RbV3Sb5,cited,Yin,"Yin, Q. et al., Superconductivity and normal-state properties of ... (entry truncated)"
+arxiv-2104.14022-r1,2104.14022,CsV3Sb5,cited,Ortiz,"Ortiz, Gomes (truncated)"
+arxiv-2104.14022-r1,2104.14022,CsV3Sb5,cited,Ortiz,"Ortiz, Sarte (truncated)"
+arxiv-2106.06497-r1,2106.06497,CsV3Sb5,cited,Fu,"Fu, Zhao, Chen, Yin, Tu ... (truncated)"
+arxiv-2106.06497-r1,2106.06497,CsV3Sb5,cited,,See Supplemental Material for detailed experimental methods
+arxiv-2109.06809-r1,2109.06809,,cited,Ortiz,"Ortiz, Gomes"
+arxiv-2109.06809-r1,2109.06809,,cited,Ortiz,"Ortiz, Teicher"
+arxiv-2109.06809-r1,2109.06809,,cited,Ortiz,"Ortiz, Sarte"
+arxiv-2109.06809-r1,2109.06809,,cited,Yin,"Yin, Tu (entries truncated)"
+arxiv-1912.12288-r1,1912.12288,KV3Sb5,original,Ortiz,"Ortiz, New kagome prototype materials: discovery of KV3Sb5, RbV3Sb5, CsV3Sb5 (journal not given)"
+arxiv-2101.10193-r1,2101.10193,RbV3Sb5,original,Ortiz,"Ortiz (entry truncated, no journal)"
+arxiv-2102.10959-r1,2102.10959,KV3Sb5,cited,Ortiz,"Ortiz (entry truncated, no journal)"
+arxiv-2102.10987-r1,2102.10987,CsV3Sb5,cited,Ortiz,"Ortiz (entry truncated, no journal)"
+arxiv-2103.09769-r1,2103.09769,RbV3Sb5,original,Yin,"Yin, Superconductivity and normal-state properties of kagome metal RbV3Sb5 (journal not given)"
+arxiv-2103.09769-r2,2103.09769,CsV3Sb5,original,Yin,"Yin, Superconductivity and normal-state properties of kagome metal RbV3Sb5 (journal not given)"
+arxiv-2103.11796-r1,2103.11796,CsV3Sb5,cited,Ortiz,Ortiz (entry truncated)
+arxiv-2103.11796-r1,2103.11796,CsV3Sb5,cited,Yu,Yu (entry truncated)
+arxiv-2103.11796-r2,2103.11796,CsV3Sb5,cited,Ortiz,Ortiz (entry truncated)
+arxiv-2103.11796-r2,2103.11796,CsV3Sb5,cited,Yu,Yu (entry truncated)
+arxiv-2104.00374-r1,2104.00374,CsV3Sb5,cited,Ortiz,Ortiz (entry truncated)
+arxiv-2104.00374-r1,2104.00374,CsV3Sb5,cited,Yu,"Yu, arXiv:2102.10987 (2021)"
+arxiv-2104.00374-r1,2104.00374,CsV3Sb5,cited,Yang,Yang (entry truncated)
+arxiv-2104.00374-r1,2104.00374,CsV3Sb5,cited,Chen,"Chen, arXiv:2103.13759 (2021)"
+arxiv-2104.01015-r1,2104.01015,CsV3Sb5,cited,Ortiz,Ortiz (entry truncated)
+arxiv-2104.06698-r1,2104.06698,CsV3Sb5,cited,Chen,Chen (entry truncated)
+arxiv-2104.08042-r1,2104.08042,CsV3Sb5,cited,Wang,"Wang (entry [41], truncated)"
+arxiv-2104.08810-r1,2104.08810,CsV3Sb5,cited,Ortiz,"Ortiz, entry truncated"
+arxiv-2104.14487-r1,2104.14487,RbV3Sb5,original,Ortiz,"Ortiz, entry truncated"
+arxiv-2104.14487-r2,2104.14487,KV3Sb5,original,Ortiz,"Ortiz, entry truncated"
+arxiv-2105.04542-r1,2105.04542,CsV3Sb5,original,Ortiz,"Ortiz, entry truncated"
+arxiv-2105.07732-r1,2105.07732,KV3Sb5,cited,Ortiz,"Ortiz, entry truncated"
+arxiv-2105.09248-r1,2105.09248,CsV3Sb5,cited,Ortiz,"Ortiz, entry truncated"
+arxiv-2105.09248-r1,2105.09248,CsV3Sb5,cited,Zhao,"Zhao, entry truncated"
+arxiv-2105.11393-r1,2105.11393,CsV3Sb5,cited,Yin,"Yin, Chinese (journal truncated)"
+arxiv-2107.00269-r1,2107.00269,RbV3Sb5,cited,Yin,"Yin, Superconductivity (entry truncated)"
+arxiv-2107.02688-r1,2107.02688,KV3Sb5,original,Ortiz,"Ortiz, New kagome prototype materials (truncated)"
+arxiv-2107.04545-r1,2107.04545,CsV3Sb5,original,Ortiz,"Ortiz, entry truncated"
+arxiv-2107.11326-r1,2107.11326,CsV3Sb5,cited,Ortiz,"Ortiz, entry truncated"
+arxiv-2108.09434-r1,2108.09434,RbV3Sb5,cited,Ortiz,"Ortiz, entry truncated"
+arxiv-2108.09434-r1,2108.09434,RbV3Sb5,cited,Ortiz,"Ortiz, entry truncated"
+arxiv-2108.10263-r1,2108.10263,CsV3Sb5,cited,Ortiz,"Ortiz, New kagome prototype materials (truncated)"
+arxiv-2109.03418-r1,2109.03418,CsV3Sb5,original,Yin,"Yin, Chin. Phys. Lett. 38, 037403 (2021)"
+arxiv-2110.00289-r1,2110.00289,CsV3Sb5,cited,Zhao,Zhao (journal not given in list)
+arxiv-2110.09056-r1,2110.09056,RbV3Sb5,cited,Ortiz,"Ortiz, Phys. Rev. Mater. 3 (2019)"
+arxiv-2110.09056-r1,2110.09056,RbV3Sb5,cited,Ortiz,Ortiz (journal not given in list)
+arxiv-2110.09056-r2,2110.09056,KV3Sb5,cited,Ortiz,"Ortiz, Phys. Rev. Mater. 3 (2019)"
+arxiv-2110.09056-r2,2110.09056,KV3Sb5,cited,Ortiz,Ortiz (journal not given in list)
+arxiv-2110.10553-r1,2110.10553,CsV3Sb5,cited,Yu,"Yu, Phys. Rev. B (volume, page not given)"
+arxiv-2110.10912-r1,2110.10912,CsV3Sb5-xSnx,cited,,Supplemental Information (not a paper)
+arxiv-2110.12651-r1,2110.12651,Cs(V1-xTix)3Sb5,original,,Supplementary Materials (not a paper)
+arxiv-2110.13085-r1,2110.13085,CsV3Sb5,cited,Ortiz,"Ortiz, Teicher, Hu (journal not given in list)"
+arxiv-2111.00727-r1,2111.00727,CsV3Sb5,cited,Ortiz,"Ortiz, Gomes (journal not given in list)"
+arxiv-2112.07501-r1,2112.07501,RbV3Sb5,cited,Ortiz,"Ortiz, Gomes (no journal in list)"
+arxiv-2112.07501-r1,2112.07501,RbV3Sb5,cited,Ortiz,"Ortiz, Sarte (no journal in list)"
+arxiv-2112.15288-r1,2112.15288,CsV3Sb5,cited,Mu,Mu (journal not given in list)
+arxiv-2201.05188-r1,2201.05188,KV3Sb5,cited,Ortiz,"Ortiz, Gomes"
+arxiv-2201.05188-r1,2201.05188,KV3Sb5,cited,Ortiz,"Ortiz, Teicher"
+arxiv-2201.05188-r1,2201.05188,KV3Sb5,cited,Ortiz,"Ortiz, Sarte (no journals in list)"
+arxiv-2201.05188-r2,2201.05188,RbV3Sb5,cited,Ortiz,"Ortiz, Gomes"
+arxiv-2201.05188-r2,2201.05188,RbV3Sb5,cited,Ortiz,"Ortiz, Teicher"
+arxiv-2201.05188-r2,2201.05188,RbV3Sb5,cited,Ortiz,"Ortiz, Sarte (no journals in list)"
+arxiv-2201.05188-r3,2201.05188,CsV3Sb5,cited,Ortiz,"Ortiz, Gomes"
+arxiv-2201.05188-r3,2201.05188,CsV3Sb5,cited,Ortiz,"Ortiz, Teicher"
+arxiv-2201.05188-r3,2201.05188,CsV3Sb5,cited,Ortiz,"Ortiz, Sarte (no journals in list)"
+arxiv-2201.05330-r1,2201.05330,CsV3Sb5,cited,Ortiz,"Ortiz, 'New kagome prototype materials' (journal not given)"
+arxiv-2203.09386-r1,2203.09386,CsV3Sb5,cited,Ortiz,"Ortiz (entry truncated, no journal in list)"
+arxiv-2204.09637-r1,2204.09637,Yb0.5Co3Ge3,original,Weiland,"Weiland, Cryst. (entry truncated)"
+arxiv-2204.09637-r1,2204.09637,Yb0.5Co3Ge3,original,Canfield,"Canfield, Philos. Mag. 96, 84 (2016)"
+arxiv-2205.06317-r1,2205.06317,KV3Sb5-xSnx,cited,Oey,"Oey (entry truncated, no journal in list)"
+arxiv-2205.06317-r2,2205.06317,RbV3Sb5-xSnx,cited,Oey,"Oey (entry truncated, no journal in list)"
+arxiv-2209.01089-r1,2209.01089,KV3Sb5,cited,Zhao,"Zhao (entry truncated, no journal)"
+arxiv-2209.01089-r2,2209.01089,RbV3Sb5,cited,Zhao,"Zhao (entry truncated, no journal)"
+arxiv-2209.01089-r3,2209.01089,CsV3Sb5,cited,Zhao,"Zhao (entry truncated, no journal)"
+arxiv-2209.13342-r1,2209.13342,CsV3Sb5,cited,Ortiz,"Ortiz (entry truncated, no journal)"
+arxiv-2209.13342-r2,2209.13342,RbV3Sb5,cited,Ortiz,"Ortiz (entry truncated, no journal)"
+arxiv-2209.14556-r1,2209.14556,CsV3Sb5,cited,Ortiz,"Ortiz (entry truncated, no journal)"
+arxiv-2210.10437-r1,2210.10437,CsV3Sb5,original,Wang,"Wang, Adv. Mater. 33 (entry truncated)"
+arxiv-2210.16890-r1,2210.16890,CsV3Sb5,cited,Wang,"Wang (entry truncated, no journal)"
+arxiv-2211.04570-r2,2211.04570,"(K,Rb,Cs)V3Sb5",original,Ortiz,Ortiz (entry truncated)
+arxiv-2211.04570-r2,2211.04570,"(K,Rb,Cs)V3Sb5",original,Ortiz,Ortiz (entry truncated)
+arxiv-2211.04570-r2,2211.04570,"(K,Rb,Cs)V3Sb5",original,Ortiz,Ortiz (entry truncated)
+arxiv-2211.15102-r1,2211.15102,CsV3Sb5,cited,Ortiz,"Ortiz (entry truncated, no journal)"
+arxiv-2212.04447-r1,2212.04447,CsTi3Bi5,cited,Yang,"Yang (entry truncated, no journal)"
+arxiv-2301.07374-r1,2301.07374,CsV3Sb5,original,Ortiz,Ortiz (entry truncated)
+arxiv-2301.07374-r1,2301.07374,CsV3Sb5,original,Ortiz,Ortiz (entry truncated)
+arxiv-2301.12034-r1,2301.12034,KV3Sb5,cited,Wang,"Wang (entry truncated, no journal)"
+arxiv-2301.12034-r2,2301.12034,RbV3Sb5,cited,Wang,"Wang (entry truncated, no journal)"
+arxiv-2301.12034-r3,2301.12034,CsV3Sb5,cited,Wang,"Wang (entry truncated, no journal)"
+arxiv-2303.01225-r1,2303.01225,CsV3Sb5,cited,Ortiz,"Ortiz, New kagome prototype materials: KV3Sb5, RbV3Sb5, CsV3Sb5 (journal not given)"
+arxiv-2303.06915-r1,2303.06915,Cs(V0.97Nb0.03)3Sb5,cited,Ortiz,"Ortiz, Gomes, Morey, Winiarski (title and journal not given)"
+arxiv-2303.06915-r2,2303.06915,Cs(V0.93Nb0.07)3Sb5,cited,Ortiz,"Ortiz, Gomes, Morey, Winiarski (title and journal not given)"
+arxiv-2304.01084-r1,2304.01084,KV3Sb5,original,Ortiz,"Ortiz, Gomes, Morey, Winiarski (title and journal not given)"
+arxiv-2304.01740-r1,2304.01740,CsV3Sb5,cited,Xiao,"Xiao, Coexistence of multiple stacking charge (journal not given)"
+arxiv-2304.01740-r1,2304.01740,CsV3Sb5,cited,Zhong,"Zhong, arXiv:2303.00875"
+arxiv-2304.01740-r2,2304.01740,Cs(V1-xTax)3Sb5,cited,Xiao,"Xiao, Coexistence of multiple stacking charge (journal not given)"
+arxiv-2304.01740-r2,2304.01740,Cs(V1-xTax)3Sb5,cited,Zhong,"Zhong, arXiv:2303.00875"
+arxiv-2304.01740-r3,2304.01740,Cs(V1-xNbx)3Sb5,cited,Xiao,"Xiao, Coexistence of multiple stacking charge (journal not given)"
+arxiv-2304.01740-r3,2304.01740,Cs(V1-xNbx)3Sb5,cited,Zhong,"Zhong, arXiv:2303.00875"
+arxiv-2305.02751-r1,2305.02751,CsV3Sb5,cited,Ortiz,"Ortiz, Phys. Rev. Mater. 3, 094407 (2019)"
+arxiv-2306.00593-r1,2306.00593,CsV3Sb5,cited,Yin,"Yin, Nature 612, 647 (2022)"
+arxiv-2306.10230-r1,2306.10230,ScV6Sn6,original,Arachchige,"Arachchige, Meier, Marshall, Matsuoka, Xue, McGuire, Hermann, Cao (journal not given)"
+arxiv-2308.07482-r1,2308.07482,CsV3Sb5,original,Ni,"Ni (list entry truncated, no journal)"
+arxiv-2310.12890-r1,2310.12890,CsV3Sb5,cited,Ortiz,"Ortiz, Phys. Rev. Lett. 125, 247002 (2020)"
+arxiv-2311.05156-r1,2311.05156,CsV3Sb5,cited,Ortiz,Ortiz (entry truncated)
+arxiv-2311.05156-r1,2311.05156,CsV3Sb5,cited,Duan,Duan (entry truncated)
+arxiv-2312.16640-r1,2312.16640,CsV3Sb5,cited,Huang,Huang (entry truncated)
+arxiv-2312.16640-r1,2312.16640,CsV3Sb5,cited,Ortiz,Ortiz (entry truncated)
+arxiv-2401.13628-r1,2401.13628,CsTi3Bi5,cited,Yang,Yang (entry truncated)
+arxiv-2401.13628-r2,2401.13628,RbTi3Bi5,cited,Yang,Yang (entry truncated)
+arxiv-2401.15918-r1,2401.15918,CsV3Sb5(Ti-dopedandpristine),cited,Ortiz,"Ortiz, New kagome prototype materials (entry truncated, no journal)"
+arxiv-2401.15918-r2,2401.15918,CsV3Sb5(Ta-doped),cited,Zhong,"Zhong, Nodeless electron pairing in CsV3Sb5-derived kagome superconductors (entry truncated)"
+arxiv-2403.02577-r1,2403.02577,RbTi3Bi5,original,Zhou,Zhou (entry truncated)
+arxiv-2403.04391-r1,2403.04391,CsV3Sb5,cited,Ortiz,Ortiz (entry truncated)
+arxiv-2403.09950-r1,2403.09950,FeGe,cited,,"Supplemental Material, link.aps.org"
+arxiv-2403.11416-r1,2403.11416,RbV3Sb5,cited,Song,Song (entry truncated)
+arxiv-2412.18446-r1,2412.18446,CsV3Sb5,cited,,Supplemental Material [47] (sample growth)
+arxiv-2412.18446-r2,2412.18446,Cs(V0.86Ta0.14)3Sb5,cited,,Supplemental Material [47] (sample growth)
+arxiv-2501.18389-r1,2501.18389,RbTi3Bi5,cited,Werhahn,"Werhahn, The kagomé metals RbTi3Bi5 (entry truncated, no journal)"
+arxiv-2502.14347-r1,2502.14347,KV3Sb5,cited,Wang,"Wang, Zhang, Wang, Poon, Tsang (entry truncated, no journal)"
+arxiv-2503.07442-r1,2503.07442,CsV3Sb5,cited,Ortiz,Ortiz et al. (entry truncated)
+arxiv-2503.07442-r1,2503.07442,CsV3Sb5,cited,Ortiz,Ortiz et al. (entry truncated)
+arxiv-2503.07474-r1,2503.07474,RbV3Sb5,cited,Ortiz,"Ortiz, New kagome prototype materials (no journal in entry)"
+arxiv-2503.07474-r1,2503.07474,RbV3Sb5,cited,Ortiz,"Ortiz, Superconductivity in the Z2 kagome (no journal in entry)"
+arxiv-2503.07474-r2,2503.07474,KV3Sb5,cited,Ortiz,"Ortiz, New kagome prototype materials (no journal in entry)"
+arxiv-2503.07474-r2,2503.07474,KV3Sb5,cited,Ortiz,"Ortiz, Superconductivity in the Z2 kagome (no journal in entry)"
+arxiv-2503.15849-r1,2503.15849,CsV3Sb5,cited,Ortiz,"Ortiz, Teicher, Hu, Zuo, Sarte (entry truncated, no journal)"
+arxiv-2504.01763-r1,2504.01763,CsV3Sb5,cited,Ortiz,"Ortiz, New kagome prototype materials: discovery of KV3Sb5, RbV3Sb5, CsV3Sb5 (no journal in entry)"
+arxiv-2508.16099-r1,2508.16099,CVS,cited,Le,"Le, Nature 630, 64 (2024)"
+arxiv-2511.21195-r1,2511.21195,RbV3Sb5,cited,Yin,"Yin, Superconductivity and normal-state properties of kagome... (entry cut off, no journal)"
+arxiv-2512.11341-r1,2512.11341,CsV3Sb5,cited,Qian,"Qian, Revealing competition between CDW and SC (no journal)"
+arxiv-2512.11341-r1,2512.11341,CsV3Sb5,cited,Liu,"Liu, Absence of E2g Nematic Instability (no journal)"
+arxiv-2601.01428-r1,2601.01428,AV3Sb5,cited,Ortiz,"Ortiz, New kagome prototype materials: discovery of KV3Sb5, RbV3Sb5, and CsV3Sb5 (no journal)"
+arxiv-2601.01428-r1,2601.01428,AV3Sb5,cited,Ortiz,Ortiz (entry cut off)
+arxiv-2602.17915-r1,2602.17915,CsV3Sb5-xSnx,original,Ortiz,Ortiz (journal not shown)
+arxiv-2602.17915-r1,2602.17915,CsV3Sb5-xSnx,original,Ortiz,Ortiz (journal not shown)
+arxiv-2605.05101-r1,2605.05101,CsV3Sb5,original,Commun,"Nat. Commun. 12, 6727 (2021) (first author not shown)"
+arxiv-2606.25251-r1,2606.25251,CsV3Sb5,original,Ortiz,"Ortiz, Phys. Rev. Mater. 3, 094407 (2019)"
+arxiv-2606.29749-r1,2606.29749,CsV3Sb5,cited,Zhong,Zhong (journal not shown)
+arxiv-2607.11115-r1,2607.11115,CsV3Sb5,original,Ortiz,"Ortiz, Phys. Rev. Lett. 125, 247002 (2020)"
+arxiv-2607.14803-r1,2607.14803,CsV3Sb5,original,Ortiz,Ortiz (journal not shown)
+arxiv-2607.27148-r1,2607.27148,CsV3Sb5,original,Ortiz,Ortiz (journal not shown)
+arxiv-2609.11927-r1,2609.11927,RbV3Sb5-xSnx,cited,Oey,Oey (journal not shown)
+arxiv-2609.22794-r1,2609.22794,KV3Sb5,cited,Yu,Yu (journal not shown)
+arxiv-2609.22794-r2,2609.22794,RbV3Sb5,cited,Yu,Yu (journal not shown)
+arxiv-2610.12257-r1,2610.12257,Cs(V0.86Ta0.14)3Sb5,original,Liu,Liu (journal not shown)
+arxiv-2611.31362-r1,2611.31362,CsV3Sb5,cited,Ortiz,Ortiz (journal not shown)
+arxiv-2611.31362-r1,2611.31362,CsV3Sb5,cited,Stier,Stier (journal not shown)
+arxiv-2611.31362-r2,2611.31362,KV3Sb5,cited,Ortiz,Ortiz (journal not shown)
+arxiv-2611.31362-r2,2611.31362,KV3Sb5,cited,Stier,Stier (journal not shown)

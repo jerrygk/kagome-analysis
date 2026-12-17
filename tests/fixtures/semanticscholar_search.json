@@ -1,0 +1,137 @@
+{
+ "total": 49,
+ "offset": 0,
+ "data": [
+  {
+   "paperId": "f4d00942997ac76ae5c07ac375d4beb4f7b6ed69",
+   "externalIds": {
+    "ArXiv": "2502.14347",
+    "PubMedCentral": "12021104",
+    "DOI": "10.1002/advs.202415012",
+    "CorpusId": 276482616,
+    "PubMed": "40019445"
+   },
+   "title": "Discovery of a New Phase in Thin Flakes of KV3Sb5 under Pressure",
+   "venue": "Advancement of science",
+   "year": 2025,
+   "openAccessPdf": {
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202415012",
+    "status": "GOLD",
+    "license": "CCBY",
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.14347, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "authors": [
+    {
+     "authorId": "2188982594",
+     "name": "Zhe-Yu Wang"
+    },
+    {
+     "authorId": "49680688",
+     "name": "Ling-Fei Wang"
+    },
+    {
+     "authorId": "102553103",
+     "name": "King-Yau Yip"
+    }
+   ],
+   "abstract": null
+  },
+  {
+   "paperId": "b530352aa564f1997db3d384c3dd956ce2ad4bab",
+   "externalIds": {
+    "ArXiv": "2504.16620",
+    "DOI": "10.1016/j.scib.2025.02.018",
+    "CorpusId": 276492369,
+    "PubMed": "40055094"
+   },
+   "title": "Fluctuated lattice-driven charge density wave far above the condensation temperature in kagome superconductor KV3Sb5.",
+   "venue": "Science Bulletin",
+   "year": 2025,
+   "openAccessPdf": {
+    "url": "https://doi.org/10.1016/j.scib.2025.02.018",
+    "status": "HYBRID",
+    "license": "CCBY",
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.16620, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "authors": [
+    {
+     "authorId": "2189502151",
+     "name": "Hao-Ran Liu"
+    },
+    {
+     "authorId": "2052999622",
+     "name": "Shao-Feng Duan"
+    },
+    {
+     "authorId": "2190994319",
+     "name": "Xiang-Qi Liu"
+    }
+   ],
+   "abstract": null
+  },
+  {
+   "paperId": "629525bd24daf46e661ce4ab07ecba5c3bd1966a",
+   "externalIds": {
+    "ArXiv": "2012.15709",
+    "DOI": "10.1038/s41563-021-01034-y",
+    "CorpusId": 233872276,
+    "PubMed": "34112979"
+   },
+   "title": "Unconventional chiral charge order in kagome superconductor KV3Sb5",
+   "venue": "Nature Materials",
+   "year": 2020,
+   "openAccessPdf": {
+    "url": "https://www.dora.lib4ri.ch/psi/dload/psi:38090/PDF2/view",
+    "status": "GREEN",
+    "license": "other-oa",
+    "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2012.15709, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "authors": [
+    {
+     "authorId": "4034935",
+     "name": "Yu-Xiao Jiang"
+    },
+    {
+     "authorId": "15253393",
+     "name": "Jia-Xin Yin"
+    },
+    {
+     "authorId": "114366723",
+     "name": "M. Denner"
+    }
+   ],
+   "abstract": null
+  },
+  {
+   "paperId": "22f8691602052a9a6dad6f1aa0b62fbc22cef829",
+   "externalIds": {
+    "DOI": "10.1088/0256-307X/42/12/120704",
+    "CorpusId": 282186228
+   },
+   "title": "Three-Dimensional van Hove Singularities and Charge Density Wave Evolution in Kagome Lattice KV3Sb5",
+   "venue": "Chinese Physics Letters",
+   "year": 2025,
+   "openAccessPdf": {
+    "url": "",
+    "status": "CLOSED",
+    "license": null,
+    "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1088/0256-307X/42/12/120704?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1088/0256-307X/42/12/120704, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+   },
+   "authors": [
+    {
+     "authorId": "2282991474",
+     "name": "Yu Huang"
+    },
+    {
+     "authorId": "2291982527",
+     "name": "Haiyang Ma"
+    },
+    {
+     "authorId": "2256982882",
+     "name": "W. Xia"
+    }
+   ],
+   "abstract": null
+  }
+ ]
+}

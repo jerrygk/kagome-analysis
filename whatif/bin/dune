@@ -1,0 +1,3 @@
+(executable
+ (name whatif)
+ (libraries kgr_whatif))
